@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bitcount+Grid+Single:wght@100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+nav{
+    display: flex;
+    /* gap: 145px; */
+    align-items: center;
+    padding: 15px 70px;
+    /* position: fixed; */
+    background-color: orange;
+    width: 100%;
+    z-index: 1;
+    margin-bottom: 135px;
+    /* margin-left: 75px; */
+}
+
+ 
+
+nav .logo{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav .logo h4{
+    color: white;
+    font-size: 30px;
+    font-family: "Arvo", serif;
+}
+
+nav img{
+    border-radius: 50%;
+}
+
+#eat{
+    display: none;
+}
+
+#heck{
+    font-size: 30px;
+    margin-left: 30px;
+    color: white;
+}
+
+nav ul{
+    margin-left: 400px;
+}
+
+nav ul li{
+    
+    list-style: none;
+    display: inline;
+}
+
+
+nav ul li a{
+    margin-left: 35px;
+    text-decoration: none;
+    color:  white;
+    font-size: 20px;
+}
+
+nav ul li a:hover{
+    color: goldenrod;
+    text-decoration: underline;
+}
+
+nav button a{
+    height: 25px;
+    width: 95px;
+    text-decoration: none;
+    color: black;
+}
+
+ nav button{
+    height: 3vh;
+    margin-left: 400px;
+    width: 125px;
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+nav button:hover{
+    background-color: black;
+    color: white;
+}
+
+nav button a:hover{
+    color: white;
+}

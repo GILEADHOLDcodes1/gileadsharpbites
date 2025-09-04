@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharpbites.com/menu</title>
+    <link rel="stylesheet" href="CSS/menu.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <img src="images/Spoon fork and plate vector icon symbol illustration restaurant logo design _ Premium Vector.jpeg" alt="" height="65px">
+
+            <h4>SharpBites</h4>
+        </div>
+
+        <i class="fa fa-bars eat" id="eat"></i>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="order.html">Order</a></li>
+            <li><a href="services.html">Services</a></li>
+            <button><a href="signup.html">sign in</a></button>
+
+        </ul>
+
+        
+      <a href="order.html"><i class="fa fa-shopping-cart" id="heck"></i></a>
+
+
+        
+    </nav>
+
+    <section>
+        <div class="pick">
+            <div class="kick">
+                <img src="images/Grilled Steak with Chimichurri Sauce and Roasted Potatoes.jpeg" alt="" height="335px">
+                <div class="cart">
+                    <div>
+                    <h5>Grilled steak</h5>
+                    <p>Juicy steak served with sides</p>
+                    <span>$10</span>
+                    </div>
+                    <button class="cart-btn" onclick="addToCart('Grilled Steak', 10)"><i class="fa fa-shopping-cart"></i></button>
+                </div>
+            </div>
+            <div class="kick">
+                <img src="images/504c7149-1693-432e-8d8e-943abb2eb5ae.jpeg" alt="" height="635px" >
+                <div class="cart">
+                    <div>
+                    <h5>Fried rice</h5>
+                    <p>Authentic fried rice with chicken</p>
+                    <span>$5</span>
+                    </div>
+                    <button class="cart-btn" onclick="addToCart('Fried rice', 5)"><i class="fa fa-shopping-cart"></i></button>
+                </div>
+            </div>
+            <div class="kick">
+                <img src="images/La tilapia cuite au four est une option idéale….jpeg" alt="" height="635px">
+                <div class="cart">
+                    <div>
+                    <h5>Grilled fish</h5>
+                    <p>Well flavoured and grilled tilapia</p>
+                    <span>$9</span>
+                    </div>
+                    <button class="cart-btn" onclick="addToCart('Grilled Fish', 20)"><i class="fa fa-shopping-cart"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="pick">
+            <div class="kick">
+                <img src="images/Sick of recipes that promise flavor but come up….jpeg" alt="" height="635px">
+                <div class="cart">
+                    <div>
+                    <h5>Pepperoni pizza</h5>
+                    <p>double crust Pepperoni pizza</p>
+                    <span>$10</span>
+                    </div>
+                    <button class="cart-btn" onclick="addToCart('Pepperoni Pizza', 10)"><i class="fa fa-shopping-cart"></i></button>
+                </div>
+            </div>
+            <div class="kick">
+                <img src="images/Spaghetti Bolognese - Frau Virtin.jpeg" alt="" height="635px" width="420px" >
+                <div class="cart">
+                    <div>
+                    <h5>Spaghetti Bolognese</h5>
+                    <p>Wholesome Spaghetti Bolognese</p>
+                    <span>$12</span>
+                    </div>
+                    <button class="cart-btn" onclick="addToCart('Spaghetti Bolognese', 12)"><i class="fa fa-shopping-cart"></i></button>
+                </div>
+            </div>
+            <div class="kick">
+                <img src="images/241a474c-dff6-4389-af51-f25fe7fcd9ae.jpeg" alt="" height="635px" width="420px">
+                <div class="cart">
+                    <div>
+                    <h5>Burger</h5>
+                    <p>Double cheese hamburger</p>
+                    <span>$9</span>
+                    </div>
+                    <button class="cart-btn" onclick="addToCart('Hamburger', 9)"><i class="fa fa-shopping-cart"></i></button>
+                </div>
+            </div>
+        </div>
+         <div class="pick">
+            <div class="kick">
+                <img src="images/bef7e104-9ba5-48ef-b016-be811b211712.jpeg" alt="" height="635px">
+                <div class="cart">
+                    <div>
+                    <h5>Butter Chicken</h5>
+                    <p>Indian spicy butter chicken</p>
+                    <span>$10</span>
+                    </div>
+                    <button class="cart-btn" onclick="addToCart('Butter Chicken', 10)"><i class="fa fa-shopping-cart"></i></button>
+                </div>
+            </div>
+            <div class="kick">
+                <img src="images/5e0319c6-4ef7-48ad-a1d6-e55b95320c62.jpeg" alt="" height="635px" >
+                <div class="cart">
+                    <div>
+                    <h5>Chicken Kebab</h5>
+                    <p>Heartwarming chicken kebab on a stick</p>
+                    <span>$5</span>
+                    </div>
+                    <button class="cart-btn" onclick="addToCart('Chicken Kebab', 5, 'https://eatfinefood.com/chicken-yakitori-skewers-your-new-go-to-weeknight-hero/')"><i class="fa fa-shopping-cart"></i></button>
+                </div>
+            </div>
+            <div class="kick">
+                <img src="images/Southwestern Chicken Wrap  Spice up your meals….jpeg" alt="" height="635px">
+                <div class="cart">
+                    <div>
+                    <h5>Chicken Wrap</h5>
+                    <p>spicy chicken wrap with side sauce</p>
+                    <span>$9</span>
+                    </div>
+                    <button class="cart-btn" onclick="addToCart('Chicken wrap', 20)"><i class="fa fa-shopping-cart"></i></button>
+                </div>
+            </div>
+        </div>
+         <div class="pick">
+            <div class="kick">
+                <img src="images/000ac8a7-012b-4e68-b39f-0bfcaa1e8c65.jpeg" alt="" height="635px">
+                <div class="cart">
+                    <div>
+                    <h5>Ceaser Salad</h5>
+                    <p>Healthy and rich ceaser salad</p>
+                    <span>$10</span>
+                    </div>
+                    <button class="cart-btn" onclick="addToCart('Ceaser Salad', 10)"><i class="fa fa-shopping-cart"></i></button>
+                </div>
+            </div>
+            <div class="kick">
+                <img src="images/687393fe-2e26-4fbc-8329-c124208d97a8.jpeg" alt="" height="635px" >
+                <div class="cart">
+                    <div>
+                    <h5>English Breakfast</h5>
+                    <p>standard English/Nigerian breakfast</p>
+                    <span>$10</span>
+                    </div>
+                    <button class="cart-btn" onclick="addToCart('English Breakfast', 10)"><i class="fa fa-shopping-cart"></i></button>
+                </div>
+            </div>
+            <div class="kick">
+                <img src="images/15 Delicious Japanese Family Meal Ideas You’ll….jpeg" alt="" height="635px" width="420px">
+                <div class="cart">
+                    <div>
+                    <h5>Sushi</h5>
+                    <p>Delicious family sized fish sushi</p>
+                    <span>$9</span>
+                    </div>
+                    <button class="cart-btn" onclick="addToCart('Sushi', 9)"><i class="fa fa-shopping-cart"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <script src="Javascript/menu.js"></script>
+</body>
+</html>

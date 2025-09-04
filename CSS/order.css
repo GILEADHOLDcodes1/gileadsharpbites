@@ -1,0 +1,288 @@
+/* ====== General Reset ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #fafafa;
+  color: #333;
+  /* padding: 20px; */
+}
+
+nav{
+    display: flex;
+    /* gap: 145px; */
+    align-items: center;
+    padding: 15px 50px;
+    /* position: fixed; */
+    background-color: orange;
+    width: 100%;
+    z-index: 1;
+    margin-bottom: 135px;
+    /* margin-left: 75px; */
+}
+
+ 
+
+nav .logo{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav .logo h4{
+    color: white;
+    font-size: 30px;
+    font-family: "Arvo", serif;
+}
+
+
+nav img{
+    border-radius: 50%;
+}
+
+#heck{
+    font-size: 30px;
+    margin-left: 30px;
+    color: white;
+}
+
+#eat{
+    display: none;
+}
+
+nav ul{
+    margin-left: 400px;
+}
+
+nav ul li{
+    
+    list-style: none;
+    display: inline;
+}
+
+
+nav ul li a{
+    margin-left: 35px;
+    text-decoration: none;
+    color:  white;
+    font-size: 20px;
+}
+
+nav ul li a:hover{
+    color: goldenrod;
+    text-decoration: underline;
+}
+
+nav button a{
+    height: 25px;
+    width: 95px;
+    text-decoration: none;
+    color: black;
+}
+
+ nav button{
+    height: 3vh;
+    margin-left: 400px;
+    width: 125px;
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+nav button:hover{
+    background-color: black;
+    color: white;
+}
+
+nav button a:hover{
+    color: white;
+}
+
+/* ====== Header ====== */
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 70px;
+  color: #2c3e50;
+}
+
+header p {
+  color: #555;
+}
+
+.cart-link {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  background: #27ae60;
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+.cart-link:hover {
+  background: #2ecc71;
+}
+
+/* ====== Menu Items & Cart Items ====== */
+.menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.menu-items,
+#cartItems {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 1000px;
+}
+
+/* ====== Each Item Card ====== */
+.item {
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.item:hover {
+  transform: translateY(-5px);
+}
+
+.item img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.item h3 {
+  margin: 10px 0;
+  font-size: 18px;
+  color: #2c3e50;
+}
+
+.item p {
+  font-size: 14px;
+  color: #777;
+}
+
+.item span {
+  font-size: 16px;
+  font-weight: bold;
+  display: block;
+  margin: 10px 0;
+  color: #27ae60;
+}
+
+/* ====== Buttons ====== */
+.cart-btn {
+  background: #27ae60;
+  border: none;
+  color: white;
+  font-size: 16px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cart-btn:hover {
+  background: #2ecc71;
+  transform: scale(1.05);
+}
+
+.cart-btn i {
+  margin-right: 5px;
+}
+
+/* ====== Total + Checkout ====== */
+#total {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+#orderBtn {
+  margin-top: 15px;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* media query was ERE */ 
+@media screen and (max-width: 760px){
+
+    .nav-links {
+    display: none;
+    }
+
+    nav .logo img{
+        margin-left: -25px;
+    }
+
+    .nav-links.active {
+        display: block;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 110%;
+        height: 50vh;
+        background: rgba(0, 0, 0, 0.9);
+        text-align: center;
+        margin-left: -0px;
+    }
+
+    .nav-links.active li {
+        display: block;
+        margin: 20px 125px;
+        margin-right: 195px;
+    }
+
+    .nav-links.active button {
+        display: block;
+        margin: 23px 125px;
+        padding: 2px 20px;
+        width: 135px;
+        height: 30px;
+        text-align: center;
+    }
+
+    nav ul{
+        display: none;
+    }
+
+    #heck{
+        display: none;
+    }
+
+    nav button{
+        display: none;
+    }
+    
+    nav img{
+        height: 75px;
+        margin-left: -70px;
+    }
+
+    #eat{
+        display: block;
+        color: white;
+        font-size: 30px;
+        margin-left: 40px;
+    }
+}

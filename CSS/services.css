@@ -1,0 +1,369 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bitcount+Grid+Single:wght@100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+}
+
+nav{
+    display: flex;
+    /* gap: 145px; */
+    align-items: center;
+    padding: 15px 100px;
+    /* position: fixed; */
+    background-color: orange;
+    width: 100%;
+    z-index: 1;
+    margin-bottom: 135px;
+    /* margin-left: 75px; */
+}
+
+ 
+
+nav .logo{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav .logo h4{
+    color: white;
+    font-size: 30px;
+    font-family: "Arvo", serif;
+}
+
+nav img{
+    border-radius: 50%;
+}
+
+#heck{
+    font-size: 30px;
+    margin-left: -5px;
+    color: white;
+}
+
+nav ul{
+    margin-left: 400px;
+}
+
+nav ul li{
+    
+    list-style: none;
+    display: inline;
+}
+
+
+nav ul li a{
+    margin-left: 35px;
+    text-decoration: none;
+    color:  white;
+    font-size: 20px;
+}
+
+nav ul li a:hover{
+    color: goldenrod;
+    text-decoration: underline;
+}
+
+nav button a{
+    height: 25px;
+    width: 95px;
+    text-decoration: none;
+    color: black;
+}
+
+ nav button{
+    height: 3vh;
+    margin-left: 400px;
+    width: 125px;
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+nav button:hover{
+    background-color: black;
+    color: white;
+}
+
+nav button a:hover{
+    color: white;
+}
+
+header .dine{
+    background-color: beige;
+    margin-top: -140px;
+    /* padding-top: 65px; */
+    padding-left: 100px;
+    /* align-items: center; */
+    gap: 100px;
+}
+
+header .dine{
+    display: flex;
+}
+
+.dine img{
+    margin-left: -60px;
+}
+
+header .dine h1{
+    font-size: 40px;
+    /* background-image: url(../images/Transitioning\ from\ self-taught\ supper\ club\ amateur…\ \(1\).jpeg); */
+    /* font-family: "Arvo", serif; */
+    width: 70%;
+    margin-top: 110px;
+}
+
+.close{
+    margin-left: 95px;
+    margin-top: -300px;
+}
+
+.kitchen{
+    /* background-image: url(../images/Project\ by\ Craft\ &\ Concept\ __\ Design\ Partner….jpeg); */
+    background-repeat: no-repeat;
+    /* background-size: ; */
+    height: 750px;
+    margin-top: 150px;
+}
+
+.kitchen h2{
+    font-size: 40px;
+    width: 40%;
+    text-align: center;
+    margin-left: 550px;
+}
+
+.kitchen img{
+    margin-left: 480px;
+    margin-top: 40px;
+    height: 650px;
+    width: 450px;
+}
+
+.tooth{
+    display: flex;
+    gap: 30px;
+    margin-left: -45px;
+}
+
+footer{
+    background-color: hsl(260, 8%, 14%);
+    display: flex;
+    padding: 65px 25px;
+    margin-top: 130px;
+}
+
+footer img{
+    color: white;
+}
+
+footer .feature{
+    margin-left: 45px;
+}
+
+footer .feature b{
+    color: white;
+    padding-left: 125px;
+    padding-bottom: 75px;
+    margin-bottom: 30px;
+}
+
+footer .feature li{
+    list-style: none;
+}
+
+footer .feature li a{
+    text-decoration: none;
+    color: white;
+    line-height: 2rem;
+    padding-left: 125px;
+}
+
+/* footer  .face{
+    padding-left: 750px;
+} */
+
+/* media query starts here */
+@media screen and (MAX-WIDTH: 768PX) {
+    nav ul li{
+        display: none;
+    }
+}
+
+/* media query was ERE */
+@media screen and (max-width: 760px){
+
+    .nav-links {
+    display: none;
+    }
+
+    .nav-links.active {
+        display: block;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        height: 50vh;
+        background: rgba(0, 0, 0, 0.9);
+        text-align: center;
+        margin-left: -0px;
+    }
+
+    .nav-links.active li {
+        display: block;
+        margin: 20px ;
+    }
+
+    .nav-links.active button {
+        display: block;
+        margin: 23px 125px;
+        padding: 2px 20px;
+        width: 135px;
+        height: 30px;
+        text-align: center;
+    }
+
+    nav ul{
+        display: none;
+    }
+
+    #heck{
+        display: none;
+    }
+
+    nav button{
+        display: none;
+    }
+    
+    nav img{
+        height: 75px;
+        margin-left: -70px;
+    }
+
+    #eat{
+        display: block;
+        color: white;
+        font-size: 30px;
+        /* margin-left: 40px; */
+    }
+
+    header .dine{
+    background-color: beige;
+    margin-top: -140px;
+    /* padding-top: 65px; */
+    padding-left: 100px;
+    /* align-items: center; */
+    gap: 100px;
+}
+
+    header .dine{
+        flex-direction: column;
+    }
+
+    .dine img{
+        margin-left: -110px;
+        width: 385px;
+        height: 500px;
+        margin-bottom: 645px;
+    }
+
+    header .dine h1{
+        font-size: 20px;
+        /* background-image: url(../images/Transitioning\ from\ self-taught\ supper\ club\ amateur…\ \(1\).jpeg); */
+        /* font-family: "Arvo", serif; */
+        width: 80%;
+        margin-top: 40px;
+        margin-left: -40px;
+    }
+
+    .close{
+        margin-left: 15px;
+        margin-top: -160px;
+        width: 305px;
+        height: 460px;
+        margin-bottom: 345px;
+    }
+
+    .kitchen{
+        /* background-image: url(../images/Project\ by\ Craft\ &\ Concept\ __\ Design\ Partner….jpeg); */
+        background-repeat: no-repeat;
+        /* background-size: ; */
+        height: 750px;
+        margin-top: 150px;
+    }
+
+    .kitchen h2{
+        font-size: 30px;
+        width: 100%;
+        text-align: center;
+        margin-left: 2px;
+        margin-bottom: 990px;
+        margin-top: -400px;
+    }
+
+    .kitchen img{
+        /* margin-left: 480px; */
+        margin-bottom: 940px;
+        height: 690px;
+        width: 590px;
+        margin-top: -970px;
+        margin-left: -155px;
+    }
+
+    .tooth{
+        flex-direction: column;
+        gap: 30px;
+        margin-left: -45px;
+    }
+
+    .teeth{
+        display: none;
+    }
+
+    footer{
+        background-color: hsl(260, 8%, 14%);
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 25px;
+        margin-top: 130px;
+        gap: 20px;
+    }
+
+    footer img{
+        color: white;
+    }
+
+    footer .feature{
+        margin-left: -115px;
+        margin-top: 30px;
+    }
+
+    footer .feature b{
+        color: white;
+        padding-left: 125px;
+        padding-bottom: 75px;
+        margin-bottom: 30px;
+    }
+
+    footer .feature li{
+        list-style: none;
+    }
+
+    footer .feature li a{
+        text-decoration: none;
+        color: white;
+        line-height: 2rem;
+        padding-left: 125px;
+    }
+
+    footer  .face{
+        margin-left: -115px;
+        display: block;
+    }
+}

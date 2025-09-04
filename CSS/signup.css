@@ -1,0 +1,334 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+nav{
+    display: flex;
+    /* gap: 145px; */
+    align-items: center;
+    padding: 15px 45px;
+    /* position: fixed; */
+    /* background-color: black; */
+    width: 100%;
+    z-index: 1;
+    margin-bottom: 135px;
+}
+
+nav .logo{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-left: 30px;
+}
+
+nav .logo h4{
+    color: white;
+    font-size: 30px;
+    font-family: "Arvo", serif;
+}
+
+nav img{
+    border-radius: 50%;
+}
+
+
+#heck{
+    font-size: 30px;
+    margin-left: 50px;
+    /* color: white; */
+}
+
+nav ul{
+    margin-left: 400px;
+}
+
+nav ul li{
+    
+    list-style: none;
+    display: inline;
+}
+
+#eat{
+    display: none;
+}
+
+nav ul li a{
+    margin-left: 35px;
+    text-decoration: none;
+    color:  white;
+    font-size: 20px;
+}
+
+nav ul li a:hover{
+    color: goldenrod;
+    text-decoration: underline;
+}
+
+nav button a{
+    height: 25px;
+    width: 95px;
+    text-decoration: none;
+    color: black;
+}
+
+ nav button{
+    height: 3vh;
+    margin-left: 4000px;
+    width: 125px;
+    font-size: 20px;
+    border-radius: 9px;
+    border-color: white;
+}
+
+nav button:hover{
+    background-color: black;
+    /* color: purple; */
+}
+
+nav button a:hover{
+    color: white;
+}
+
+
+body{
+    /* margin: auto; */
+    background-image: url(../images/Transitioning\ from\ self-taught\ supper\ club\ amateur…\ \(1\).jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 875px;
+    
+}
+
+input{
+    margin-left: 635px;
+    margin-top: 45px;
+    /* margin-bottom: 50px; */
+    padding: 3px 9px;
+    width: 500px;
+    height: 45px;
+    border-radius: 30px;
+    display: block;
+}
+
+h1{
+    margin-top: 95px;
+    margin-bottom: 45px;
+    margin-left: 540px;
+    color: azure;
+    font-size: 45px;
+    font-family: "Bitcount Grid Single", system-ui;
+    text-align: center;
+    width: 40%;
+}
+
+.button{
+    width: 125px;
+    height: 35px;
+    margin-top: 75px;
+    margin-left: 835px;
+    font-size: 25px;
+    border-radius: 9px;
+    border-color: orange;
+    background-color: orange;
+    color: white;
+}
+
+.button:hover{
+    background-color: black;
+    color: orange;
+    border-color: black;
+}
+
+#errormessage {
+    display: none;
+    color: red;
+    margin-left: 655px;
+}
+
+#select{
+    width: 500px;
+    height: 45px;
+    border-radius: 30px;
+     margin-left: 635px;
+    margin-top: 45px;
+}
+
+/* media query was ERE */
+@media screen and (max-width: 760px){
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    nav{
+        display: flex;
+        /* gap: 145px; */
+        align-items: center;
+        padding: 15px 45px;
+        /* position: fixed; */
+        /* background-color: black; */
+        width: 100%;
+        z-index: 1;
+        margin-bottom: 35px;
+    }
+
+    .nav-links.active {
+        display: block;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        height: 50vh;
+        background-color: black;
+        text-align: center;
+        margin-left: -0px;
+    }
+
+    .nav-links.active li {
+        display: block;
+        margin: 20px 135px;
+        margin-right: 195px;
+    }
+
+    .nav-links.active button {
+        display: block;
+        margin: 23px 145px;
+        padding: 2px 20px;
+        width: 135px;
+        height: 30px;
+        text-align: center;
+    }
+
+    nav .logo{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-left: 40px;
+    }
+
+    nav .logo h4{
+        color: white;
+        font-size: 30px;
+        font-family: "Arvo", serif;
+        margin-left: 20px;
+    }
+
+    nav img{
+        border-radius: 50%;
+        height: 75px;
+        margin-left: -70px;
+    }
+
+
+    #heck{
+        display: none;
+    }
+
+    nav ul{
+        display:  none;
+    }
+
+    nav ul li{
+        
+        list-style: none;
+        display: inline;
+    }
+
+
+    nav ul li a{
+        margin-left: 35px;
+        text-decoration: none;
+        color:  white;
+        font-size: 20px;
+    }
+
+    nav ul li a:hover{
+        color: goldenrod;
+        text-decoration: underline;
+    }
+
+
+    nav button{
+        display: none;
+
+    }
+
+    nav button:hover{
+        background-color: black;
+        color: purple;
+    }
+
+    nav button a:hover{
+        color: white;
+    }
+
+
+    body{
+        /* margin: auto; */
+        background-image: url(../images/Transitioning\ from\ self-taught\ supper\ club\ amateur…\ \(1\).jpeg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        
+    }
+
+    input{
+        margin-left: 35px;
+        margin-top: 45px;
+        /* margin-bottom: 50px; */
+        padding: 3px 9px;
+        width: 300px;
+        height: 45px;
+        border-radius: 30px;
+        display: block;
+    }
+
+    h1{
+        margin-top: 35px;
+        margin-bottom: 45px;
+        margin-left: 20px;
+        color: azure;
+        font-size: 25px;
+        font-family: "Bitcount Grid Single", system-ui;
+        text-align: center;
+        width: 90%;
+    }
+
+    .button{
+        width: 165px;
+        height: 35px;
+        margin-bottom: -35px;
+        margin-left: 110px;
+        font-size: 25px;
+    }
+
+    #errormessage {
+        display: none;
+        color: red;
+        margin-left: 55px;
+    }
+
+    #eat{
+        display: block;
+        color: white;
+        font-size: 30px;
+        margin-left: 50px;
+    }
+
+    #select{
+        width: 300px;
+        height: 45px;
+        border-radius: 30px;
+        margin-left: 35px;
+        margin-top: 45px;
+    }
+}

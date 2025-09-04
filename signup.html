@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sharpbite.com\signin</title>
+    <link rel="stylesheet" href="CSS/signup.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+<body>
+
+     <nav>
+        <div class="logo">
+            <img src="images/Spoon fork and plate vector icon symbol illustration restaurant logo design _ Premium Vector.jpeg" alt="" height="65px">
+
+            <h4>Sharpbites</h4>
+        </div>
+
+        <i class="fa fa-bars eat" id="eat"></i>
+
+
+        <ul id="nav-links" >
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="order.html">Order</a></li>
+            <li><a href="services.html">Services</a></li>
+            <button style="margin-left: 430px;"><a href="signup.html">sign in</a></button>
+            
+        </ul>
+
+        
+        <a href="order.html"><i class="fa fa-shopping-cart" id="heck"></i></a>
+
+       
+    </nav>
+
+    <form id="myform" onsubmit="return validateform()">
+
+        
+
+            <h1>Signup for a lifetime of ease and enjoyment</h1>
+
+            <div>
+                <input type="text" id="sname" placeholder="Surname">
+                <span id="errormessage">Enter your first name</span>
+            </div>
+            
+            <input type="text" id="fname" placeholder="First Name">
+            <p id="errormessage">Enter your surname</p>
+            <select name="" id="select" aria-placeholder="">
+                <option value="">   Ikeja</option>
+                <option value="">Oshodi</option>
+                <option value="">Victoria Island</option>
+                <option value="">Mainland</option>
+                <option value="">Lekki</option>
+            </select>
+            <p id="errormessage">Select your area of residence</p>
+
+            <input style="margin-top: 45px;" type="email" id="email" placeholder="Email Address">
+            <p id="errormessage">Enter your email</p>
+            <input type="password" id="password" placeholder="Password">
+            <p id="errormessage"Enter your password></p>
+
+
+            <button id="button" class="button" onclick="validateform()">Sign in</button>
+    </form>
+
+    <script src="Javascript/signup.js"></script>
+</body>
+</html>

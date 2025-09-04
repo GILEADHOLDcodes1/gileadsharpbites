@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bitcount+Grid+Single:wght@100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+nav{
+    display: flex;
+    /* gap: 145px; */
+    align-items: center;
+    padding: 15px 10px;
+    /* position: fixed; */
+    /* background-color: white; */
+    width: 100%;
+    z-index: 1;
+    margin-bottom: 135px;
+    margin-left: 75px;
+}
+
+ 
+
+nav .logo{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav .logo h4{
+    color: white;
+    font-size: 30px;
+    font-family: "Arvo", serif;
+}
+
+nav img{
+    border-radius: 50%;
+}
+
+#heck{
+    font-size: 30px;
+    margin-left: 30px;
+    color: white;
+}
+
+nav ul{
+    margin-left: 400px;
+}
+
+nav ul li{
+    
+    list-style: none;
+    display: inline;
+}
+
+
+nav ul li a{
+    margin-left: 35px;
+    text-decoration: none;
+    color:  white;
+    font-size: 20px;
+}
+
+nav ul li a:hover{
+    color: goldenrod;
+    text-decoration: underline;
+}
+
+nav button a{
+    height: 25px;
+    width: 95px;
+    text-decoration: none;
+    color: black;
+}
+
+ nav button{
+    height: 3vh;
+    margin-left: 400px;
+    width: 125px;
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+nav button:hover{
+    background-color: black;
+    color: white;
+}
+
+nav button a:hover{
+    color: white;
+}
+
+header h1{
+    font-size: 135px;
+    font-family: "Archivo Black", sans-serif;
+    margin-top: 25px;
+    margin-left: 45px;
+    color: white;
+    width: 50%;
+}
+
+header p{
+    font-size: 25px;
+    font-family: "Roboto", sans-serif;
+    margin-top: 55px;
+    margin-left: 65px;
+    line-height: 2.3rem;
+    color: white;
+    width: 30%;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+}
+
+#eat{
+    display: none;
+}
+
+.bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* media query was ERE */ 
+@media screen and (max-width: 760px){
+
+    .nav-links {
+    display: none;
+    }
+
+    .nav-links.active {
+        display: block;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        height: 50vh;
+        background: rgba(0, 0, 0, 0.9);
+        text-align: center;
+        margin-left: -0px;
+    }
+
+    .nav-links.active li {
+        display: block;
+        margin: 20px ;
+    }
+
+    .nav-links.active button {
+        display: block;
+        margin: 23px 125px;
+        padding: 2px 20px;
+        width: 135px;
+        height: 30px;
+        text-align: center;
+    }
+
+    nav ul{
+        display: none;
+    }
+
+    #heck{
+        display: none;
+    }
+
+    nav button{
+        display: none;
+    }
+    
+    nav img{
+        height: 75px;
+        margin-left: -70px;
+    }
+
+    #eat{
+        display: block;
+        color: white;
+        font-size: 30px;
+        margin-left: 40px;
+    }
+
+    header h1{
+        font-size: 45px;
+        font-family:  "Archivo Black", sans-serif;
+        margin-top: 25px;
+        margin-left: 45px;
+        color: white;
+        width: 90%;
+    }
+
+    header p{
+        font-size: 13px;
+        font-family: "Roboto", sans-serif;
+        margin-top: 35px;
+        margin-left: 45px;
+        line-height: 1.3rem;
+        color: white;
+        width: 50%;
+    }
+    
+    .bg-video {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: -1;
+    }
+    
+}
